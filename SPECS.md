@@ -897,7 +897,7 @@ No scheduler dependency: `time.Ticker` plus a last-event timestamp covers period
 
 ## Distribution
 
-Same pipeline as secondhand/no-mistakes/treehouse: release-please, conventional commits, GitHub Releases with linux/darwin amd64+arm64 tarballs and checksums, `go install github.com/atqamz/secondpeer@latest`, nix flake, install.sh, `peer update` self-update with daily version-check notice.
+Same pipeline as secondhand/no-mistakes/treehouse: release-please, conventional commits, GitHub Releases with linux/darwin amd64+arm64 tarballs and checksums, `go install github.com/atqamz/peer@latest`, nix flake, install.sh, `peer update` self-update with daily version-check notice.
 
 ## Implementation plan
 
